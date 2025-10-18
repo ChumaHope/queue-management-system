@@ -16,7 +16,7 @@ export function AdminPanel() {
   const [systemConfig, setSystemConfig] = useState<any[]>([])
   const [users, setUsers] = useState<any[]>([])
   const [serviceWindows, setServiceWindows] = useState<any[]>([])
-  const [systemMetrics, setSystemMetrics] = useState<any>({})
+  const [SystemMetrics, setSystemMetrics] = useState<any>({})
   const [isLoading, setIsLoading] = useState(false)
 
   const adminService = AdminService.getInstance()
